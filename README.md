@@ -1,4 +1,4 @@
-# kiria
+# Google Developer Groups on Campus Japan Hackation - kiria
 
 ハッカソンチーム: kiria
 
